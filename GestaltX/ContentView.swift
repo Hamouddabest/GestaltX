@@ -135,8 +135,8 @@ struct ContentView: View {
             }
             ScrollView {
                 VStack(alignment: .leading, spacing: 8) {
-                    ForEach(Array(log.enumerated()), id: \.offset) { _, line in
-                        Text("> " + line)
+                    ForEach(Array(log.enumerated()), id: \.offset) { entry in
+                        Text("> " + entry.element)
                             .font(.system(size: 12, design: .monospaced))
                             .foregroundStyle(.green.opacity(0.9))
                             .frame(maxWidth: .infinity, alignment: .leading)
