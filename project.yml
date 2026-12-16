@@ -1,0 +1,21 @@
+name: GestaltX
+options:
+  bundleIdPrefix: com.hamouddabest
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  GestaltX:
+    type: application
+    platform: iOS
+    sources:
+      - path: GestaltX
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.hamouddabest.GestaltX
+        PRODUCT_NAME: GestaltX
+        INFOPLIST_KEY_CFBundleDisplayName: GestaltX
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGNING_ALLOWED: NO
